@@ -1,0 +1,2 @@
+No offer popup
+Test completed: Meesho app opened and search performed
